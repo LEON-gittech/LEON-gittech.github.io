@@ -13,7 +13,7 @@ profile:
     <p>Top Talent Intern @ MiniMax</p>
     <p>Shanghai / Nanjing, China</p>
     <p><code>zzw.cs [at] smail.nju.edu.cn</code></p>
-    <p><a href="/assets/rendercv/rendercv_output/Zezhou_Wang_CV.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Download CV (PDF)</a></p>
+    <p><a href="/assets/pdf/Zezhou_Wang_CV.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Download CV (PDF)</a></p>
 
 selected_papers: true
 social: true
