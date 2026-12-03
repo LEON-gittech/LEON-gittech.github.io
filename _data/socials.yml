@@ -8,4 +8,8 @@ huggingface:
   logo: https://huggingface.co/front/assets/huggingface_logo-noborder.svg
   title: Hugging Face
   url: https://huggingface.co/LEONW24
+xiaohongshu:
+  logo: /assets/img/xiaohongshu.svg
+  title: Xiaohongshu
+  url: https://www.xiaohongshu.com/user/profile/60db33cf000000000101fea8
 cv_pdf: /assets/pdf/Zezhou_Wang_CV.pdf
