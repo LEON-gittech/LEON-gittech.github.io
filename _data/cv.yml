@@ -1,11 +1,9 @@
 cv:
   name: Zezhou Wang
-  label: Ph.D. Student in Computer Science | Top Talent Intern @ MiniMax
-  email: zzw.cs@smail.nju.edu.cn
+  headline: Ph.D. Student in Computer Science @ Nanjing University | Top Talent Intern @ MiniMax
   location: Shanghai / Nanjing, China
-  image: ""
-  summary: Ph.D. student in Computer Science at Nanjing University and Top Talent Intern at MiniMax, focusing on GUI Agents, World Models, Environment Synthesis, Reinforcement Learning (RLVR), and Large Language Models.
-
+  email: zzw.cs@smail.nju.edu.cn
+  website: https://leon-gittech.github.io
   social_networks:
     - network: GitHub
       username: LEON-gittech
@@ -13,25 +11,26 @@ cv:
       username: ptBoxvQAAAAJ
 
   sections:
+    Summary:
+      - Ph.D. student in Computer Science at Nanjing University (advised by Prof. Zhuzhong Qian) and Top Talent Intern at MiniMax, focusing on Computer-Use / GUI Agents, World Models, Environment Synthesis, Reinforcement Learning (RLVR), and Large Language Models.
+
     Education:
       - institution: Nanjing University
-        location: Nanjing, China
-        url: https://www.nju.edu.cn/en/
         area: Computer Science and Technology
-        studyType: Ph.D. Candidate
+        degree: Ph.D. Candidate
         start_date: 2024-09
         end_date: 2029-06
+        location: Nanjing, China
         highlights:
           - "Advisor: Prof. Zhuzhong Qian (School of Computer Science)"
           - "Research focus: Computer-Use / GUI Agents, World Models, Agent Reinforcement Learning, and LLMs"
 
       - institution: East China Normal University (ECNU)
-        location: Shanghai, China
-        url: https://english.ecnu.edu.cn/
         area: Software Engineering
-        studyType: B.Eng.
+        degree: B.Eng.
         start_date: 2020-09
         end_date: 2024-06
+        location: Shanghai, China
         highlights:
           - "Honor: Shanghai Outstanding Graduate (2024)"
 
@@ -43,27 +42,27 @@ cv:
         end_date: present
         summary: Selected into the MiniMax Top Talent Intern Program.
         highlights:
-          - "Research and engineering on foundation models, autonomous agents, and reinforcement learning."
+          - Research and engineering on foundation models, autonomous agents, and reinforcement learning.
 
       - company: Tongyi Lab (Alibaba), MAI-UI Team
         position: Research Intern
         location: Beijing, China
         start_date: 2026-01
         end_date: 2026-10
-        summary: Mentored by Yue Wang. Working on trace-driven GUI world modeling and scalable reinforcement learning environments for GUI agents.
+        summary: Mentored by Yue Wang. Worked on trace-driven GUI world modeling and scalable reinforcement learning environments.
         highlights:
-          - "Trace2World: Formulated GUI environment construction as a trace-to-world modeling problem, reconciling real GUI interaction traces into a source-linked WorldSpec / EnvContract and compiling executable, verifiable GUI worlds for RL and Sim-to-Real transfer."
-          - "Constructed 50 environments from 1,570 real traces, achieving 91.1% end-to-end workflow reproduction and 94.0% simulated-to-real transfer retention, improving real-device benchmark success by +16.3 points."
+          - "Trace2World: Formulated GUI environment generation as trace-to-world modeling, reconciling real GUI traces into a source-linked WorldSpec / EnvContract compiled into executable, verifiable GUI worlds."
+          - "Constructed 50 environments from 1,570 real traces, achieving 91.1% end-to-end workflow reproduction and 94.0% sim-to-real retention (+16.3 pts on 100 real-device tasks)."
 
       - company: Microsoft Research Asia (MSRA), Multimedia Intelligence Group
         position: Research Intern
         location: Beijing, China
         start_date: 2025-05
         end_date: 2025-12
-        summary: Mentored by Yan Lu and Xiaoyi Zhang. Built distributed GUI agent RL infrastructure and led research on scalable web environment synthesis and expert-to-policy assimilation.
+        summary: Mentored by Yan Lu and Xiaoyi Zhang. Built distributed GUI agent RL infrastructure and led InfiniteWeb and BEPA.
         highlights:
-          - "Verl_GUI: Designed and built a distributed RL framework for long-horizon, multi-turn VLM GUI agents on top of veRL, featuring a heterogeneous CPU Rollout / GPU Train architecture and asynchronous task queue as core group infrastructure."
-          - "System Optimization: Resolved node communication bottlenecks (offloading network overhead to local computation), fixed train-rollout logprob conditioning mismatches, and implemented parallel environment initialization."
+          - "Verl_GUI: Designed and built a distributed RL framework for long-horizon, multi-turn VLM GUI agents on veRL with heterogeneous CPU Rollout / GPU Train architecture and asynchronous task queues."
+          - "System Optimization: Resolved node communication bottlenecks, fixed train-rollout logprob conditioning mismatches, and implemented parallel environment initialization."
           - "Led InfiniteWeb (ACL 2026 Oral, co-first author) and BEPA (ACL 2026 Main, first author)."
 
       - company: ByteDance (TikTok)
@@ -71,15 +70,15 @@ cv:
         location: Shanghai, China
         start_date: 2023-12
         end_date: 2025-05
-        summary: Worked on Trust & Safety (TnS) RAG misinformation detection and Location-Based Services (LBS) POI aggregation.
+        summary: Worked on TikTok Trust & Safety RAG misinformation detection and TikTok LBS POI aggregation.
         highlights:
-          - "TikTok TnS — RAG Misinformation Detection: Designed an LLM-driven Fact Bank recommendation pipeline with a fine-tuned dense retrieval encoder, achieving 92% top-3 relevance on hard evaluation sets."
-          - "TikTok LBS — POI Aggregation: Built a two-stage small-model recall + LLM deduplication architecture, enhancing 7B model reasoning via knowledge distillation and RL to outperform traditional decision-tree baselines."
+          - "TikTok TnS: Designed an LLM-driven Fact Bank recommendation pipeline with a fine-tuned dense retrieval encoder, achieving 92% top-3 relevance on hard evaluation sets."
+          - "TikTok LBS: Built a two-stage small-model recall + LLM deduplication architecture, enhancing 7B model reasoning via knowledge distillation and RL to outperform decision trees."
 
     Publications:
       - title: "Trace2World: Reconstructing App Worlds from Real Interaction Traces for Scalable GUI Agent Training"
         authors:
-          - Zezhou Wang
+          - "**Zezhou Wang**"
           - Hanzhang Zhou
           - Panrong Tong
           - Quyu Kong
@@ -87,133 +86,95 @@ cv:
           - Steven Hoi
           - Zhuzhong Qian
           - Yue Wang
-        publisher: arXiv preprint arXiv:2610.30792
-        releaseDate: 2026-10-22
+        journal: arXiv preprint arXiv:2610.30792
+        date: 2026-10
         url: https://arxiv.org/abs/2610.30792
-        summary: Separates global behavior reconstruction from code implementation to synthesize source-validated, executable app worlds from real interaction traces for GUI agent RL.
 
       - title: "InfiniteWeb: Scalable Web Environment Synthesis for GUI Agent Training"
         authors:
-          - Ziyun Zhang*
-          - Zezhou Wang*
+          - "Ziyun Zhang (co-first)"
+          - "**Zezhou Wang** (co-first)"
           - Xiaoyi Zhang
           - Zongyu Guo
           - Jiahao Li
           - Bin Li
           - Yan Lu
-        publisher: Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026, Oral)
-        releaseDate: 2026-07-01
-        url: https://aclanthology.org/2026.acl-long.1313/
-        summary: Automated synthesis of interconnected websites, tasks, and verifiable evaluators via Unified Specification and Task-Centric TDD; 9k+ Hugging Face downloads; boosts OSWorld success from 24.5% to 31.4%.
+        journal: "Proceedings of ACL 2026 (Main Conference, Oral)"
+        date: 2026-07
+        doi: 10.18653/v1/2026.acl-long.1313
 
       - title: "From Off-Policy to On-Policy: Enhancing GUI Agents via Bi-level Expert-to-Policy Assimilation"
         authors:
-          - Zezhou Wang
+          - "**Zezhou Wang**"
           - Ziyun Zhang
           - Xiaoyi Zhang
           - Zhuzhong Qian
           - Yan Lu
-        publisher: Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026)
-        releaseDate: 2026-07-01
-        url: https://aclanthology.org/2026.acl-long.1082/
-        summary: Introduces BEPA (Self-Rolled Execution + Self-Aligned Off-Policy Cache) to bridge structural mismatch in RLVR; improves UITARS-1.5-7B on OSWorld-Verified from 22.87% to 32.13% and held-out generalization from 5.74% to 10.30%.
+        journal: "Proceedings of ACL 2026 (Main Conference)"
+        date: 2026-07
+        doi: 10.18653/v1/2026.acl-long.1082
 
       - title: "Optimizing Cross-Client Domain Coverage for Federated Instruction Tuning of Large Language Models"
         authors:
-          - Zezhou Wang
+          - "**Zezhou Wang**"
           - Yaxin Du
           - Xingjun Ma
           - Yu-Gang Jiang
           - Zhuzhong Qian
           - Siheng Chen
-        publisher: Findings of the Association for Computational Linguistics (EMNLP 2025)
-        releaseDate: 2025-11-01
-        url: https://aclanthology.org/2025.findings-emnlp.52/
-        summary: Establishes cross-client domain coverage as the key driver in FedDIT and proposes FedDCA, surpassing 11 baselines by up to 29.19% across medical, financial, and math domains.
+        journal: "Findings of EMNLP 2025"
+        date: 2025-11
+        doi: 10.18653/v1/2025.findings-emnlp.52
 
       - title: "OpenNet: Incremental Learning for Autonomous Driving Object Detection with Balanced Loss"
         authors:
-          - Zezhou Wang
+          - "**Zezhou Wang**"
           - Guitao Cao
           - Xidong Xi
           - Jiangtao Wang
-        publisher: arXiv preprint arXiv:2311.14939
-        releaseDate: 2023-11-25
+        journal: arXiv preprint arXiv:2311.14939
+        date: 2023-11
         url: https://arxiv.org/abs/2311.14939
-        summary: Incremental object detection framework for autonomous driving combining balanced loss, gradient-reshaping inductive layers, and normalized feature distillation on CODA.
 
-    Projects:
-      - name: Open-Codex-CLI
-        summary: Enhanced community fork of Codex CLI featuring non-blocking background execution, Down panel concurrent task management, and proactive memory staging.
-        highlights:
-          - "Published on npm (@leonw24/open-codex) with 11k+ downloads."
-          - "https://github.com/LEON-gittech/Open-Codex-CLI"
+    Open-Source Projects:
+      - name: "[Open-Codex-CLI](https://github.com/LEON-gittech/Open-Codex-CLI)"
         start_date: 2026-01
         end_date: present
-
-      - name: Skill2Poster
-        summary: Skill-driven academic poster generation pack for Codex that uses AI image generation for visual layout exploration and reconstructs accurate, inspectable A0 HTML/PDF posters from verified paper content.
+        summary: Enhanced Codex CLI fork featuring non-blocking background execution, Down panel concurrent task management, and proactive memory staging.
         highlights:
-          - "100+ GitHub stars with live project page and verified ACL 2026 poster showcase."
-          - "https://github.com/LEON-gittech/Skill2Poster"
+          - "Published on npm (@leonw24/open-codex) with 11k+ downloads."
+
+      - name: "[Skill2Poster](https://github.com/LEON-gittech/Skill2Poster)"
         start_date: 2026-06
         end_date: present
-
-      - name: Verl_GUI
-        summary: Distributed reinforcement learning framework for long-horizon, multi-turn VLM GUI agents built on veRL, powering BEPA training.
+        summary: Codex skill pack for academic poster generation using AI mockups for layout exploration and verified paper content for A0 HTML/PDF reconstruction.
         highlights:
-          - "Heterogeneous CPU Rollout / GPU Train architecture with asynchronous task queues and consistent train-rollout logprob alignment."
-          - "https://github.com/LEON-gittech/Verl_GUI"
+          - "100+ GitHub stars with live project page and verified ACL 2026 poster showcase."
+
+      - name: "[Verl_GUI](https://github.com/LEON-gittech/Verl_GUI)"
         start_date: 2025-05
         end_date: present
+        summary: Distributed RL framework for long-horizon, multi-turn VLM GUI agents built on veRL, powering BEPA training.
 
     Awards:
-      - title: ACL 2026 Oral Presentation
-        authors:
-          - "Association for Computational Linguistics"
-        date: 2026-07-01
-        awarder: Association for Computational Linguistics (ACL 2026)
-        summary: "InfiniteWeb: Scalable Web Environment Synthesis for GUI Agent Training selected as an Oral presentation."
+      - name: ACL 2026 Oral Presentation
+        date: 2026-07
+        summary: "InfiniteWeb selected for Oral presentation at ACL 2026 Main Conference."
 
-      - title: Shanghai Outstanding Graduate
-        authors:
-          - "Shanghai Municipal Education Commission"
-        date: 2024-06-01
-        awarder: Shanghai Municipal Education Commission
-        summary: Awarded upon graduation from East China Normal University (ECNU).
+      - name: Shanghai Outstanding Graduate
+        date: 2024-06
+        summary: "Awarded upon graduation from East China Normal University (ECNU)."
 
-      - title: Second Prize, Shanghai Collegiate Computer Design Contest
-        authors:
-          - "Shanghai Collegiate Computer Design Contest"
-        date: 2023-06-01
-        awarder: Shanghai Collegiate Computer Design Contest
-        summary: Provincial-level second prize in computer system and application design.
+      - name: Second Prize, Shanghai Collegiate Computer Design Contest
+        date: 2023-06
 
-      - title: National Second Prize, Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)
-        authors:
-          - "China Society for Industrial and Applied Mathematics (CSIAM)"
-        date: 2022-11-01
-        awarder: China Society for Industrial and Applied Mathematics (CSIAM)
-        summary: National-level second prize in mathematical modeling.
+      - name: National Second Prize, Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)
+        date: 2022-11
 
     Skills:
-      - name: Research Areas
-        level: Research
-        icon: fa-solid fa-flask
-        keywords: "GUI / Computer-Use Agents, World Models, Environment Synthesis, Reinforcement Learning (RLVR / GRPO), Large Language Models, RAG, Federated Learning"
-
-      - name: Systems & Frameworks
-        level: Engineering
-        icon: fa-solid fa-code
-        keywords: "Python, PyTorch, veRL, Distributed RL Systems, TypeScript / Node.js, HTML / CSS, Docker, Linux, Git"
-
-    Languages:
-      - name: Chinese
-        summary: "Native speaker"
-      - name: English
-        summary: "Fluent (academic writing and research communication)"
-
-    Interests:
-      - name: Research & Engineering
-        icon: fa-solid fa-compass
-        keywords: "Computer-Use Agents, Scalable Interactive Worlds, Agentic Coding Tools, Post-Training & RL Systems"
+      - label: Research Areas
+        details: GUI / Computer-Use Agents, World Models, Environment Synthesis, Reinforcement Learning (RLVR / GRPO), Large Language Models, RAG, Federated Learning
+      - label: Systems & Engineering
+        details: Python, PyTorch, veRL, Distributed RL Systems, TypeScript / Node.js, HTML / CSS, Docker, Linux, Git
+      - label: Languages
+        details: Chinese (Native), English (Fluent)
