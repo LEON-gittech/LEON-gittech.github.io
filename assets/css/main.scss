@@ -1,0 +1,55 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+@use "sass:math";
+@use "sass:string";
+
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default: "930px" }}
+);
+
+@use "themes";
+@use "layout";
+
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+// Enlarge publication preview thumbnails for clearer figure visibility
+.publications ol.bibliography li {
+  margin-bottom: 1.75rem;
+}
+
+.publications ol.bibliography li .abbr figure,
+.publications ol.bibliography li .abbr picture,
+.publications ol.bibliography li .abbr img.preview {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (min-width: 576px) {
+  .publications ol.bibliography li .row {
+    align-items: flex-start;
+  }
+
+  .publications ol.bibliography li .row > .abbr {
+    flex: 0 0 34%;
+    max-width: 34%;
+  }
+
+  .publications ol.bibliography li .row > .col-sm-8 {
+    flex: 0 0 66%;
+    max-width: 66%;
+  }
+}

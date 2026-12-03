@@ -13,6 +13,7 @@ profile:
     <p>Top Talent Intern @ MiniMax</p>
     <p>Shanghai / Nanjing, China</p>
     <p><code>zzw.cs [at] smail.nju.edu.cn</code></p>
+    <p><a href="/assets/rendercv/rendercv_output/Zezhou_Wang_CV.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Download CV (PDF)</a></p>
 
 selected_papers: true
 social: true
@@ -28,14 +29,14 @@ latest_posts:
   limit: 3
 ---
 
-I am **Zezhou Wang (王泽洲)**, a Ph.D. student in [Computer Science](https://cs.nju.edu.cn/) at [Nanjing University](https://www.nju.edu.cn/en/), advised by [Prof. Zhuzhong Qian](https://cs.nju.edu.cn/qzz/). I am currently a **Top Talent Intern (人才计划)** at **[MiniMax](https://www.minimaxi.com/)**. Previously, I received my B.Eng. in Software Engineering from [East China Normal University (ECNU)](https://english.ecnu.edu.cn/) in 2024, graduating as a **Shanghai Outstanding Graduate**.
+I am **Zezhou Wang**, a Ph.D. student in [Computer Science](https://cs.nju.edu.cn/) at [Nanjing University](https://www.nju.edu.cn/en/), advised by [Prof. Zhuzhong Qian](https://cs.nju.edu.cn/qzz/). I am currently a **Top Talent Intern** at **[MiniMax](https://www.minimaxi.com/)**. Previously, I received my B.Eng. in Software Engineering from [East China Normal University (ECNU)](https://english.ecnu.edu.cn/) in 2024, graduating as a **Shanghai Outstanding Graduate**.
 
-My research focuses on **Computer-Use / GUI Agents**, **Environment Synthesis & World Models**, **Reinforcement Learning for Agents (RLVR)**, and **Large Language Models**. Specifically, I am interested in building scalable, verifiable, and interactive environments—as well as data-efficient RL algorithms and distributed agent training infrastructure—to enable generalist agents that operate real-world software reliably.
+My research focuses on **Computer-Use / GUI Agents**, **RL Environment Synthesis**, **Reinforcement Learning for Agents (RLVR)**, and **Large Language Models**. Specifically, I am interested in synthesizing scalable, verifiable, and interactive RL environments—as well as building data-efficient RL algorithms and distributed agent training infrastructure—to enable generalist agents that operate real-world software reliably.
 
 ### Research & Industry Experience
 
-- **[MiniMax](https://www.minimaxi.com/)** — *Top Talent Intern (人才计划)* (Present, Shanghai).
-- **Tongyi Lab (Alibaba), MAI-UI Team** — *Research Intern* (2026, Beijing), working with [Yue Wang](https://yuewang-cuhk.github.io/) on reconstructing executable, source-validated app world models from real GUI interaction traces (*Trace2World*).
+- **[MiniMax](https://www.minimaxi.com/)** — *Top Talent Intern* (Jul 2026 – Present, Shanghai).
+- **Tongyi Lab (Alibaba), MAI-UI Team** — *Research Intern* (Jan 2026 – Jun 2026, Beijing), working with [Yue Wang](https://yuewang-cuhk.github.io/) on reconstructing executable, source-validated app environments from real GUI interaction traces for scalable GUI agent RL (*Trace2World*).
 - **Microsoft Research Asia (MSRA), Multimedia Intelligence Group** — *Research Intern* (May 2025 – Dec 2025, Beijing), mentored by [Yan Lu](https://www.microsoft.com/en-us/research/people/yanlu/) and Xiaoyi Zhang. Built the distributed multi-turn VLM GUI agent RL framework (*Verl_GUI*) and led *InfiniteWeb* (**ACL 2026 Oral**) and *BEPA* (**ACL 2026**).
 - **ByteDance (TikTok)** — *Algorithm Engineer Intern* (Dec 2023 – May 2025, Shanghai), working on LLM-based RAG misinformation detection (TikTok TnS) and two-stage retrieval + RL-enhanced 7B reasoning for POI aggregation (TikTok LBS).
 
@@ -43,4 +44,4 @@ My research focuses on **Computer-Use / GUI Agents**, **Environment Synthesis & 
 
 Beyond research papers, I actively build open-source agent tooling and RL infrastructure, including **[Open-Codex-CLI](https://github.com/LEON-gittech/Open-Codex-CLI)** (11k+ npm downloads), **[Skill2Poster](https://github.com/LEON-gittech/Skill2Poster)** (100+ GitHub stars), and **[Verl_GUI](https://github.com/LEON-gittech/Verl_GUI)**.
 
-Feel free to reach out via [email](mailto:zzw.cs@smail.nju.edu.cn) if you are interested in discussing GUI agents, world models, agent RL, or potential collaborations!
+Feel free to reach out via [email](mailto:zzw.cs@smail.nju.edu.cn) if you are interested in discussing GUI agents, RL environment synthesis, agent RL, or potential collaborations!

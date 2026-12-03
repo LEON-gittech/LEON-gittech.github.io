@@ -9,7 +9,7 @@ github: https://github.com/Tongyi-MAI/trace2app
 related_publications: true
 ---
 
-**Trace2World** {% cite wang2026trace2world %} formulates GUI environment generation as a **trace-to-world modeling** problem: recovering executable, verifiable, and trainable world models directly from real GUI interaction traces rather than requiring clean hand-written specifications.
+**Trace2World** {% cite wang2026trace2world %} tackles **RL environment synthesis** from real interaction data: reconstructing executable, verifiable, and trainable app environments directly from real GUI interaction traces rather than requiring clean hand-written specifications.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

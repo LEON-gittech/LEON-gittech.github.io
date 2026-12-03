@@ -4,7 +4,7 @@ title: Verl_GUI & BEPA
 description: Distributed RL framework for multi-turn VLM GUI agents on veRL and official codebase for BEPA (ACL 2026).
 img: assets/img/publication_preview/bepa.png
 importance: 3
-category: open-source
+category: research
 github: https://github.com/LEON-gittech/Verl_GUI
 related_publications: true
 ---
