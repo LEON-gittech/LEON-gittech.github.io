@@ -28,7 +28,7 @@ latest_posts:
   limit: 3
 ---
 
-I am **Zezhou Wang (王泽洲)**, a Ph.D. student in the [School of Computer Science](https://cs.nju.edu.cn/) at [Nanjing University](https://www.nju.edu.cn/en/) (2024–2029), advised by [Prof. Zhuzhong Qian](https://cs.nju.edu.cn/qzz/), and currently a **Top Talent Intern (人才计划)** at **[MiniMax](https://www.minimaxi.com/)**. Prior to my Ph.D., I received my B.Eng. in Software Engineering from [East China Normal University (ECNU)](https://english.ecnu.edu.cn/) in 2024, where I was honored as a **Shanghai Outstanding Graduate**.
+I am **Zezhou Wang (王泽洲)**, a Ph.D. student in [Computer Science](https://cs.nju.edu.cn/) at [Nanjing University](https://www.nju.edu.cn/en/), advised by [Prof. Zhuzhong Qian](https://cs.nju.edu.cn/qzz/). I am currently a **Top Talent Intern (人才计划)** at **[MiniMax](https://www.minimaxi.com/)**. Previously, I received my B.Eng. in Software Engineering from [East China Normal University (ECNU)](https://english.ecnu.edu.cn/) in 2024, graduating as a **Shanghai Outstanding Graduate**.
 
 My research focuses on **Computer-Use / GUI Agents**, **Environment Synthesis & World Models**, **Reinforcement Learning for Agents (RLVR)**, and **Large Language Models**. Specifically, I am interested in building scalable, verifiable, and interactive environments—as well as data-efficient RL algorithms and distributed agent training infrastructure—to enable generalist agents that operate real-world software reliably.
 
