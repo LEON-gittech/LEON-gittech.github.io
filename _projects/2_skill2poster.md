@@ -2,7 +2,7 @@
 layout: page
 title: Skill2Poster
 description: Codex skill pack for academic poster generation — AI mockups for layout exploration, verified paper content for A0 HTML/PDF reconstruction (100+ GitHub stars).
-img: assets/img/projects/skill2poster.png
+img: assets/img/projects/skill2poster-card.png
 importance: 2
 category: open-source
 github: https://github.com/LEON-gittech/Skill2Poster

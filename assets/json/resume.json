@@ -208,7 +208,7 @@
   "skills": [
     {
       "name": "Research Areas",
-      "level": "",
+      "level": "Core",
       "icon": "fa-solid fa-flask",
       "keywords": [
         "GUI / Computer-Use Agents",
@@ -222,7 +222,7 @@
     },
     {
       "name": "Systems & Tooling",
-      "level": "",
+      "level": "Proficient",
       "icon": "fa-solid fa-code",
       "keywords": [
         "Python",
