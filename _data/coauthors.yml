@@ -6,9 +6,17 @@
   - firstname: ["Yan", "Y."]
     url: https://www.microsoft.com/en-us/research/people/yanlu/
 
+"zhang":
+  - firstname: ["Xiaoyi", "X."]
+    url: https://www.microsoft.com/en-us/research/people/xiaoyizhang/
+
 "chen":
   - firstname: ["Siheng", "S."]
-    url: https://mediabrain.sjtu.edu.cn/sihengchen/
+    url: https://siheng-chen.github.io/
+
+"ma":
+  - firstname: ["Xingjun", "X."]
+    url: https://xingjunm.github.io/
 
 "wang":
   - firstname: ["Yue", "Y."]
@@ -16,4 +24,4 @@
 
 "hoi":
   - firstname: ["Steven", "S.", "Steven C. H.", "Steven C.H."]
-    url: https://scholar.google.com/citations?user=0p_glS0AAAAJ
+    url: https://sites.google.com/view/stevenhoi/
