@@ -37,7 +37,7 @@ My research focuses on **Computer-Use / GUI Agents**, **RL Environment Synthesis
 - **[MiniMax](https://www.minimaxi.com/)** — *Top Talent Intern* (Jul 2026 – Present, Shanghai).
 - **Tongyi Lab (Alibaba), MAI** — *Research Intern* (Jan 2026 – Jun 2026, Beijing), mentored by [Yue Wang](https://yuewang-cuhk.github.io/) under [Steven Hoi](https://sites.google.com/view/stevenhoi/), working on reconstructing executable, source-validated app environments from real GUI interaction traces for scalable GUI agent RL (*Trace2World*).
 - **Microsoft Research Asia (MSRA), Multimedia Intelligence Group** — *Research Intern* (May 2025 – Dec 2025, Beijing), mentored by [Xiaoyi Zhang](https://www.microsoft.com/en-us/research/people/xiaoyizhang/) under [Yan Lu](https://www.microsoft.com/en-us/research/people/yanlu/). Built the distributed multi-turn VLM GUI agent RL framework (*Verl_GUI*) and led *InfiniteWeb* (**ACL 2026 Oral**) and *BEPA* (**ACL 2026**).
-- **ByteDance (TikTok)** — *Algorithm Engineer Intern* (Dec 2023 – May 2025, Shanghai), working on LLM-based RAG misinformation detection (TikTok TnS) and two-stage retrieval + RL-enhanced 7B reasoning for POI aggregation (TikTok LBS).
+- **ByteDance (TikTok)** — *Algorithm Engineer Intern* (Dec 2023 – May 2025, Shanghai), working on LLM-based RAG misinformation detection in TikTok TnS (mentored by [Qiuzheng Chen](https://scholar.google.com/citations?user=-Oaud0EAAAAJ&hl=en) under [Zhenbang Sun](https://openreview.net/profile?id=~Zhenbang_Sun1)) and two-stage retrieval + RL-enhanced 7B reasoning for POI aggregation in TikTok LBS.
 
 ### Open Source
 

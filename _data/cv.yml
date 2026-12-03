@@ -70,7 +70,7 @@ cv:
         location: Shanghai, China
         start_date: 2023-12
         end_date: 2025-05
-        summary: Worked on TikTok Trust & Safety RAG misinformation detection and TikTok LBS POI aggregation.
+        summary: Worked on TikTok Trust & Safety RAG misinformation detection (mentored by Qiuzheng Chen under Zhenbang Sun) and TikTok LBS POI aggregation.
         highlights:
           - "TikTok TnS: Designed an LLM-driven Fact Bank recommendation pipeline with a fine-tuned dense retrieval encoder, achieving 92% top-3 relevance on hard evaluation sets."
           - "TikTok LBS: Built a two-stage small-model recall + LLM deduplication architecture, enhancing 7B model reasoning via knowledge distillation and RL to outperform decision trees."
