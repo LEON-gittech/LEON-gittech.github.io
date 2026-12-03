@@ -1,0 +1,11 @@
+# This file contains the social media links and usernames of the author.
+# The socials will be displayed in the order they are defined here.
+# See: https://github.com/george-gca/jekyll-socials
+email: zzw.cs@smail.nju.edu.cn
+scholar_userid: ptBoxvQAAAAJ
+github_username: LEON-gittech
+huggingface:
+  logo: https://huggingface.co/front/assets/huggingface_logo-noborder.svg
+  title: Hugging Face
+  url: https://huggingface.co/LEONW24
+cv_pdf: /assets/rendercv/rendercv_output/Zezhou_Wang_CV.pdf

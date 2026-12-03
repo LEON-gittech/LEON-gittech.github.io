@@ -1,0 +1,23 @@
+metadata:
+  last_updated: '2026-12-03'
+papers:
+  ptBoxvQAAAAJ:9yKSN-GCB0IC:
+    citations: 30
+    title: 'InfiniteWeb: Scalable Web Environment Synthesis for GUI Agent Training'
+    year: '2026'
+  ptBoxvQAAAAJ:d1gkVwhDpl0C:
+    citations: 6
+    title: 'Optimizing Cross-Client Domain Coverage for Federated Instruction Tuning of Large Language Models'
+    year: '2025'
+  ptBoxvQAAAAJ:qjMakFHDy7sC:
+    citations: 3
+    title: 'From Off-Policy to On-Policy: Enhancing GUI Agents via Bi-level Expert-to-Policy Assimilation'
+    year: '2026'
+  ptBoxvQAAAAJ:u5HHmVD_uO8C:
+    citations: 6
+    title: 'OpenNet: Incremental Learning for Autonomous Driving Object Detection with Balanced Loss'
+    year: '2023'
+  ptBoxvQAAAAJ:zYLM7Y9cAGgC:
+    citations: 0
+    title: 'Trace2World: Reconstructing App Worlds from Real Interaction Traces for Scalable GUI Agent Training'
+    year: '2026'

@@ -1,0 +1,14 @@
+github_users:
+  - LEON-gittech
+
+repo_description_lines_max: 2
+
+github_repos:
+  - LEON-gittech/Skill2Poster
+  - LEON-gittech/Open-Codex-CLI
+  - LEON-gittech/Verl_GUI
+  - Tongyi-MAI/trace2app
+  - microsoft/FIVE-UI-Evol
+  - LEON-gittech/claude-context-optimizer
+  - LEON-gittech/PhdBooster
+  - LEON-gittech/OpenNet
