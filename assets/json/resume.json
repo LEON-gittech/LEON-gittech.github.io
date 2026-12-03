@@ -78,12 +78,12 @@
       ]
     },
     {
-      "name": "Tongyi Lab (Alibaba), MAI-UI Team",
+      "name": "Tongyi Lab (Alibaba), MAI",
       "position": "Research Intern",
       "location": "Beijing, China",
       "startDate": "2026-01-01",
       "endDate": "2026-06-30",
-      "summary": "Mentored by Yue Wang. Worked on trace-driven RL environment synthesis for scalable GUI agent training.",
+      "summary": "Mentored by Yue Wang under Steven Hoi. Worked on trace-driven RL environment synthesis for scalable GUI agent training.",
       "highlights": [
         "Trace2World: Synthesizes executable, verifiable GUI RL environments from real interaction traces via a source-linked WorldSpec / EnvContract.",
         "Constructed 50 environments from 1,570 real traces with 91.1% end-to-end workflow reproduction and 94.0% simulated-to-real transfer retention (+16.3 pts on 100 real-device tasks)."

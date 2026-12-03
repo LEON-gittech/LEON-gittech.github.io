@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started my research internship at **Tongyi Lab (Alibaba), MAI-UI Team** in Beijing, working on trace-driven RL environment synthesis for GUI agents.
+Started my research internship at **Tongyi Lab (Alibaba), MAI** in Beijing, working on trace-driven RL environment synthesis for GUI agents.

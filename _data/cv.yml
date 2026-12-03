@@ -44,12 +44,12 @@ cv:
         highlights:
           - Research and engineering on foundation models, autonomous agents, and reinforcement learning.
 
-      - company: Tongyi Lab (Alibaba), MAI-UI Team
+      - company: Tongyi Lab (Alibaba), MAI
         position: Research Intern
         location: Beijing, China
         start_date: 2026-01
         end_date: 2026-06
-        summary: Mentored by Yue Wang. Worked on trace-driven RL environment synthesis for GUI agents.
+        summary: Mentored by Yue Wang under Steven Hoi. Worked on trace-driven RL environment synthesis for GUI agents.
         highlights:
           - "Trace2World: Synthesizes executable, source-validated GUI RL environments from real interaction traces via a source-linked WorldSpec / EnvContract."
           - "Constructed 50 environments from 1,570 real traces, achieving 91.1% end-to-end workflow reproduction and 94.0% sim-to-real retention (+16.3 pts on 100 real-device tasks)."
