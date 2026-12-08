@@ -40,9 +40,11 @@ cv:
         location: Shanghai, China
         start_date: 2026-07
         end_date: present
-        summary: Selected into the MiniMax Top Talent Intern Program.
+        summary: Selected into the MiniMax Top Talent Intern Program (M3.1-Flash to M4 cycle).
         highlights:
-          - Research and engineering on foundation models, autonomous agents, and reinforcement learning.
+          - "Built large-scale simulated RL environments and engineered a high-concurrency environment-hosting (Env Host) cluster for massive parallel RL rollouts."
+          - "Designed a closed-loop, fully automated RL Browser-use task synthesis pipeline."
+          - "Powered MiniMax-M4 to 80.0 (open-weight SOTA) on OSWorld v2.1 and overall SOTA on the Browser subset surpassing proprietary frontier models including Claude Opus 5.5."
 
       - company: Tongyi Lab (Alibaba), MAI
         position: Research Intern
@@ -76,6 +78,13 @@ cv:
           - "TikTok LBS: Built a two-stage small-model recall + LLM deduplication architecture, enhancing 7B model reasoning via knowledge distillation and RL to outperform decision trees."
 
     Publications:
+      - title: "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
+        authors:
+          - "MiniMax (**Zezhou Wang**, Contributor)"
+        journal: arXiv preprint arXiv:2612.11484
+        date: 2026-12
+        url: https://arxiv.org/pdf/2612.11484v1
+
       - title: "Trace2World: Reconstructing App Worlds from Real Interaction Traces for Scalable GUI Agent Training"
         authors:
           - "**Zezhou Wang**"

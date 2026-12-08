@@ -72,9 +72,11 @@
       "location": "Shanghai, China",
       "startDate": "2026-07-01",
       "endDate": "",
-      "summary": "Selected into the MiniMax Top Talent Intern Program.",
+      "summary": "Selected into the MiniMax Top Talent Intern Program (M3.1-Flash to M4 cycle).",
       "highlights": [
-        "Research and engineering on foundation models, autonomous agents, and reinforcement learning."
+        "Built large-scale simulated RL environments and engineered a high-concurrency environment-hosting (Env Host) cluster supporting massive parallel RL rollouts.",
+        "Designed a closed-loop, fully automated RL Browser-use task synthesis pipeline.",
+        "Powered MiniMax-M4 to 80.0 (open-weight SOTA) on OSWorld v2.1 and overall SOTA on the Browser subset surpassing proprietary frontier models including Claude Opus 5.5."
       ]
     },
     {
@@ -116,6 +118,13 @@
     }
   ],
   "publications": [
+    {
+      "name": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "publisher": "arXiv preprint arXiv:2612.11484",
+      "releaseDate": "2026-12-07",
+      "url": "https://arxiv.org/pdf/2612.11484v1",
+      "summary": "MiniMax (Zezhou Wang, Contributor: Computer-Use & Browser RL)."
+    },
     {
       "name": "Trace2World: Reconstructing App Worlds from Real Interaction Traces for Scalable GUI Agent Training",
       "publisher": "arXiv preprint arXiv:2610.30792",
