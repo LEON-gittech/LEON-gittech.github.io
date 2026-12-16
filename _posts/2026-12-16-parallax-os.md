@@ -7,7 +7,7 @@ tags: [operating-systems, gui-agents, computer-use, systems]
 categories: [systems, agents]
 thumbnail: assets/img/blog/parallax-os/03_parallel_write_and_pip.png
 og_image: /assets/img/blog/parallax-os/03_parallel_write_and_pip.png
-featured: true
+featured: false
 related_posts: false
 toc:
   sidebar: left
