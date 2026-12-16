@@ -2,8 +2,8 @@
 layout: default
 permalink: /blog/
 title: blog
-nav: false
-nav_order: 6
+nav: true
+nav_order: 4
 pagination:
   enabled: false
   collection: posts

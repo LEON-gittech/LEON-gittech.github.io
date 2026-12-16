@@ -23,7 +23,7 @@ announcements:
   limit: 8
 
 latest_posts:
-  enabled: false
+  enabled: true
   scrollable: true
   limit: 3
 ---
@@ -41,6 +41,6 @@ My research focuses on **Computer-Use / GUI Agents**, **RL Environment Synthesis
 
 ### Open Source
 
-Beyond research papers, I actively build open-source agent tooling and RL infrastructure, including **[Open-Codex-CLI](https://github.com/LEON-gittech/Open-Codex-CLI)** (11k+ npm downloads), **[Skill2Poster](https://github.com/LEON-gittech/Skill2Poster)** (100+ GitHub stars), and **[Verl_GUI](https://github.com/LEON-gittech/Verl_GUI)**.
+Beyond research papers, I actively build open-source agent tooling and RL infrastructure, including **[ParallaxOS](https://github.com/LEON-gittech/ParallaxOS)** (a post-AGI dual-principal desktop OS for parallel human–agent co-work), **[Open-Codex-CLI](https://github.com/LEON-gittech/Open-Codex-CLI)** (11k+ npm downloads), **[Skill2Poster](https://github.com/LEON-gittech/Skill2Poster)** (100+ GitHub stars), and **[Verl_GUI](https://github.com/LEON-gittech/Verl_GUI)**.
 
 Feel free to reach out via [email](mailto:zzw.cs@smail.nju.edu.cn) if you are interested in discussing GUI agents, RL environment synthesis, agent RL, or potential collaborations!
