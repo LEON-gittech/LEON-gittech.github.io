@@ -2,6 +2,10 @@
   url: https://arxiv.org/abs/2612.11484
   color: "#f25c3b"
 
+"ICLR":
+  url: https://iclr.cc/Conferences/2027
+  color: "#087f8c"
+
 "ACL":
   url: https://aclanthology.org/
   color: "#e63956"

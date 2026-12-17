@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Trace2World
-description: Reconstructing source-validated, executable app worlds from real interaction traces for scalable GUI agent RL.
+description: Reconstructing source-validated, executable app worlds from real interaction traces for scalable GUI agent RL (ICLR 2027).
 img: assets/img/publication_preview/trace2world.png
 importance: 1
 category: research
@@ -9,7 +9,7 @@ github: https://github.com/Tongyi-MAI/trace2app
 related_publications: true
 ---
 
-**Trace2World** {% cite wang2026trace2world %} tackles **RL environment synthesis** from real interaction data: reconstructing executable, verifiable, and trainable app environments directly from real GUI interaction traces rather than requiring clean hand-written specifications.
+Our paper **Trace2World** {% cite wang2026trace2world %} was accepted to **ICLR 2027**. Trace2World reconstructs executable app environments from real GUI interaction traces and checks them against the original workflows before training GUI agents with reinforcement learning.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

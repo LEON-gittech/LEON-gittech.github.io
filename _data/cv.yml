@@ -78,13 +78,6 @@ cv:
           - "TikTok LBS: Built a two-stage small-model recall + LLM deduplication architecture, enhancing 7B model reasoning via knowledge distillation and RL to outperform decision trees."
 
     Publications:
-      - title: "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
-        authors:
-          - "MiniMax (**Zezhou Wang**, Contributor)"
-        journal: arXiv preprint arXiv:2612.11484
-        date: 2026-12
-        url: https://arxiv.org/pdf/2612.11484v1
-
       - title: "Trace2World: Reconstructing App Worlds from Real Interaction Traces for Scalable GUI Agent Training"
         authors:
           - "**Zezhou Wang**"
@@ -95,9 +88,16 @@ cv:
           - Steven Hoi
           - Zhuzhong Qian
           - Yue Wang
-        journal: arXiv preprint arXiv:2610.30792
-        date: 2026-10
+        journal: "ICLR 2027 (accepted)"
+        date: "2027"
         url: https://arxiv.org/abs/2610.30792
+
+      - title: "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
+        authors:
+          - "MiniMax (**Zezhou Wang**, Contributor)"
+        journal: arXiv preprint arXiv:2612.11484
+        date: 2026-12
+        url: https://arxiv.org/pdf/2612.11484v1
 
       - title: "InfiniteWeb: Scalable Web Environment Synthesis for GUI Agent Training"
         authors:
